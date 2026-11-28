@@ -1,7 +1,7 @@
 {
   "season_year": "2026",
   "competition": "serie-a",
-  "scraped_at": "2026-11-27T16:10:38.180016",
+  "scraped_at": "2026-11-28T15:07:25.425328",
   "teams_summary": [
     {
       "team": "REMO",
@@ -27,7 +27,7 @@
     {
       "team": "MIRASSOL",
       "norm_team": "mirassol",
-      "prob_rebaixamento": 44.2,
+      "prob_rebaixamento": 44.3,
       "prob_campeao": 0.0,
       "prob_sulamericana": 1.9
     },
@@ -57,21 +57,21 @@
       "norm_team": "vitoria",
       "prob_rebaixamento": 0.0,
       "prob_campeao": 0.0,
-      "prob_sulamericana": 43.0
+      "prob_sulamericana": 42.9
     },
     {
       "team": "VASCO DA GAMA",
       "norm_team": "vasco da gama",
       "prob_rebaixamento": 0.0,
       "prob_campeao": 0.0,
-      "prob_sulamericana": 96.4
+      "prob_sulamericana": 96.5
     },
     {
       "team": "SÃO PAULO",
       "norm_team": "sao paulo",
       "prob_rebaixamento": 0.0,
       "prob_campeao": 0.0,
-      "prob_sulamericana": 99.571
+      "prob_sulamericana": 99.567
     },
     {
       "team": "SANTOS",
@@ -168,7 +168,7 @@
         "rank": 4,
         "team": "MIRASSOL",
         "norm_team": "mirassol",
-        "prob": 44.2
+        "prob": 44.3
       },
       {
         "rank": 5,
@@ -394,13 +394,13 @@
         "rank": 1,
         "team": "SÃO PAULO",
         "norm_team": "sao paulo",
-        "prob": 99.571
+        "prob": 99.567
       },
       {
         "rank": 1,
         "team": "VASCO DA GAMA",
         "norm_team": "vasco da gama",
-        "prob": 96.4
+        "prob": 96.5
       },
       {
         "rank": 1,
@@ -424,7 +424,7 @@
         "rank": 1,
         "team": "VITÓRIA",
         "norm_team": "vitoria",
-        "prob": 43.0
+        "prob": 42.9
       },
       {
         "rank": 1,
@@ -547,14 +547,14 @@
         "team": "FLUMINENSE",
         "norm_team": "fluminense",
         "points": 42,
-        "played": 18,
+        "played": 19,
         "wins": 13,
         "draws": 3,
-        "losses": 2,
+        "losses": 3,
         "goals_for": 32,
-        "goals_against": 17,
-        "goal_diff": 15,
-        "efficiency": 77.78
+        "goals_against": 18,
+        "goal_diff": 14,
+        "efficiency": 73.68
       },
       {
         "position": 4,
@@ -812,6 +812,20 @@
       },
       {
         "position": 2,
+        "team": "CRUZEIRO",
+        "norm_team": "cruzeiro",
+        "points": 32,
+        "played": 19,
+        "wins": 10,
+        "draws": 2,
+        "losses": 7,
+        "goals_for": 28,
+        "goals_against": 31,
+        "goal_diff": -3,
+        "efficiency": 56.14
+      },
+      {
+        "position": 3,
         "team": "PALMEIRAS",
         "norm_team": "palmeiras",
         "points": 31,
@@ -823,20 +837,6 @@
         "goals_against": 17,
         "goal_diff": 10,
         "efficiency": 54.39
-      },
-      {
-        "position": 3,
-        "team": "CRUZEIRO",
-        "norm_team": "cruzeiro",
-        "points": 29,
-        "played": 18,
-        "wins": 9,
-        "draws": 2,
-        "losses": 7,
-        "goals_for": 27,
-        "goals_against": 31,
-        "goal_diff": -4,
-        "efficiency": 53.7
       },
       {
         "position": 4,
@@ -1082,15 +1082,15 @@
         "position": 1,
         "team": "CRUZEIRO",
         "norm_team": "cruzeiro",
-        "points": 24,
-        "played": 9,
-        "wins": 8,
+        "points": 27,
+        "played": 10,
+        "wins": 9,
         "draws": 0,
         "losses": 1,
-        "goals_for": 20,
+        "goals_for": 21,
         "goals_against": 11,
-        "goal_diff": 9,
-        "efficiency": 88.89
+        "goal_diff": 10,
+        "efficiency": 90.0
       },
       {
         "position": 2,
@@ -1111,14 +1111,14 @@
         "team": "FLUMINENSE",
         "norm_team": "fluminense",
         "points": 18,
-        "played": 9,
+        "played": 10,
         "wins": 6,
         "draws": 0,
-        "losses": 3,
+        "losses": 4,
         "goals_for": 16,
-        "goals_against": 7,
-        "goal_diff": 9,
-        "efficiency": 66.67
+        "goals_against": 8,
+        "goal_diff": 8,
+        "efficiency": 60.0
       },
       {
         "position": 4,
@@ -1644,6 +1644,20 @@
     "second_half": [
       {
         "position": 1,
+        "team": "CRUZEIRO",
+        "norm_team": "cruzeiro",
+        "points": 42,
+        "played": 18,
+        "wins": 14,
+        "draws": 0,
+        "losses": 4,
+        "goals_for": 34,
+        "goals_against": 21,
+        "goal_diff": 13,
+        "efficiency": 77.78
+      },
+      {
+        "position": 2,
         "team": "FLAMENGO",
         "norm_team": "flamengo",
         "points": 40,
@@ -1657,32 +1671,18 @@
         "efficiency": 78.43
       },
       {
-        "position": 2,
-        "team": "CRUZEIRO",
-        "norm_team": "cruzeiro",
-        "points": 39,
-        "played": 17,
-        "wins": 13,
-        "draws": 0,
-        "losses": 4,
-        "goals_for": 33,
-        "goals_against": 21,
-        "goal_diff": 12,
-        "efficiency": 76.47
-      },
-      {
         "position": 3,
         "team": "FLUMINENSE",
         "norm_team": "fluminense",
         "points": 31,
-        "played": 17,
+        "played": 18,
         "wins": 9,
         "draws": 4,
-        "losses": 4,
+        "losses": 5,
         "goals_for": 28,
-        "goals_against": 18,
-        "goal_diff": 10,
-        "efficiency": 60.78
+        "goals_against": 19,
+        "goal_diff": 9,
+        "efficiency": 57.41
       },
       {
         "position": 4,
