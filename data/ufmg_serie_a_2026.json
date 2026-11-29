@@ -1,7 +1,7 @@
 {
   "season_year": "2026",
   "competition": "serie-a",
-  "scraped_at": "2026-11-28T15:07:25.425328",
+  "scraped_at": "2026-11-29T15:06:24.998280",
   "teams_summary": [
     {
       "team": "REMO",
@@ -20,65 +20,65 @@
     {
       "team": "INTERNACIONAL",
       "norm_team": "internacional",
-      "prob_rebaixamento": 94.7,
+      "prob_rebaixamento": 94.2,
       "prob_campeao": 0.0,
       "prob_sulamericana": 0.0
     },
     {
       "team": "MIRASSOL",
       "norm_team": "mirassol",
-      "prob_rebaixamento": 44.3,
+      "prob_rebaixamento": 41.9,
       "prob_campeao": 0.0,
-      "prob_sulamericana": 1.9
+      "prob_sulamericana": 7.1
     },
     {
       "team": "GRÊMIO",
       "norm_team": "gremio",
-      "prob_rebaixamento": 32.1,
+      "prob_rebaixamento": 31.1,
       "prob_campeao": 0.0,
-      "prob_sulamericana": 3.3
+      "prob_sulamericana": 12.1
     },
     {
       "team": "CORINTHIANS",
       "norm_team": "corinthians",
-      "prob_rebaixamento": 24.9,
+      "prob_rebaixamento": 24.4,
       "prob_campeao": 0.0,
-      "prob_sulamericana": 2.9
+      "prob_sulamericana": 11.1
     },
     {
       "team": "BOTAFOGO",
       "norm_team": "botafogo",
-      "prob_rebaixamento": 4.1,
+      "prob_rebaixamento": 8.4,
       "prob_campeao": 0.0,
-      "prob_sulamericana": 12.9
+      "prob_sulamericana": 13.0
     },
     {
       "team": "VITÓRIA",
       "norm_team": "vitoria",
       "prob_rebaixamento": 0.0,
       "prob_campeao": 0.0,
-      "prob_sulamericana": 42.9
+      "prob_sulamericana": 74.7
     },
     {
       "team": "VASCO DA GAMA",
       "norm_team": "vasco da gama",
       "prob_rebaixamento": 0.0,
       "prob_campeao": 0.0,
-      "prob_sulamericana": 96.5
+      "prob_sulamericana": 98.0
     },
     {
       "team": "SÃO PAULO",
       "norm_team": "sao paulo",
       "prob_rebaixamento": 0.0,
       "prob_campeao": 0.0,
-      "prob_sulamericana": 99.567
+      "prob_sulamericana": 100.0
     },
     {
       "team": "SANTOS",
       "norm_team": "santos",
       "prob_rebaixamento": 0.0,
       "prob_campeao": 0.0,
-      "prob_sulamericana": 96.4
+      "prob_sulamericana": 84.2
     },
     {
       "team": "PALMEIRAS",
@@ -113,21 +113,21 @@
       "norm_team": "coritiba",
       "prob_rebaixamento": 0.0,
       "prob_campeao": 0.0,
-      "prob_sulamericana": 40.0
+      "prob_sulamericana": 82.1
     },
     {
       "team": "BRAGANTINO",
       "norm_team": "bragantino",
       "prob_rebaixamento": 0.0,
       "prob_campeao": 0.0,
-      "prob_sulamericana": 96.1
+      "prob_sulamericana": 79.3
     },
     {
       "team": "BAHIA",
       "norm_team": "bahia",
       "prob_rebaixamento": 0.0,
       "prob_campeao": 0.0,
-      "prob_sulamericana": 38.5
+      "prob_sulamericana": 0.0
     },
     {
       "team": "ATHLETICO-PR",
@@ -141,7 +141,7 @@
       "norm_team": "atletico-mg",
       "prob_rebaixamento": 0.0,
       "prob_campeao": 0.0,
-      "prob_sulamericana": 69.0
+      "prob_sulamericana": 38.5
     }
   ],
   "probabilities": {
@@ -162,31 +162,31 @@
         "rank": 3,
         "team": "INTERNACIONAL",
         "norm_team": "internacional",
-        "prob": 94.7
+        "prob": 94.2
       },
       {
         "rank": 4,
         "team": "MIRASSOL",
         "norm_team": "mirassol",
-        "prob": 44.3
+        "prob": 41.9
       },
       {
         "rank": 5,
         "team": "GRÊMIO",
         "norm_team": "gremio",
-        "prob": 32.1
+        "prob": 31.1
       },
       {
         "rank": 6,
         "team": "CORINTHIANS",
         "norm_team": "corinthians",
-        "prob": 24.9
+        "prob": 24.4
       },
       {
         "rank": 7,
         "team": "BOTAFOGO",
         "norm_team": "botafogo",
-        "prob": 4.1
+        "prob": 8.4
       },
       {
         "rank": 8,
@@ -394,78 +394,78 @@
         "rank": 1,
         "team": "SÃO PAULO",
         "norm_team": "sao paulo",
-        "prob": 99.567
+        "prob": 100.0
       },
       {
         "rank": 1,
         "team": "VASCO DA GAMA",
         "norm_team": "vasco da gama",
-        "prob": 96.5
+        "prob": 98.0
       },
       {
         "rank": 1,
         "team": "SANTOS",
         "norm_team": "santos",
-        "prob": 96.4
-      },
-      {
-        "rank": 1,
-        "team": "BRAGANTINO",
-        "norm_team": "bragantino",
-        "prob": 96.1
-      },
-      {
-        "rank": 1,
-        "team": "ATLÉTICO-MG",
-        "norm_team": "atletico-mg",
-        "prob": 69.0
-      },
-      {
-        "rank": 1,
-        "team": "VITÓRIA",
-        "norm_team": "vitoria",
-        "prob": 42.9
+        "prob": 84.2
       },
       {
         "rank": 1,
         "team": "CORITIBA",
         "norm_team": "coritiba",
-        "prob": 40.0
+        "prob": 82.1
       },
       {
         "rank": 1,
-        "team": "BAHIA",
-        "norm_team": "bahia",
+        "team": "BRAGANTINO",
+        "norm_team": "bragantino",
+        "prob": 79.3
+      },
+      {
+        "rank": 1,
+        "team": "VITÓRIA",
+        "norm_team": "vitoria",
+        "prob": 74.7
+      },
+      {
+        "rank": 1,
+        "team": "ATLÉTICO-MG",
+        "norm_team": "atletico-mg",
         "prob": 38.5
       },
       {
-        "rank": 9,
+        "rank": 8,
         "team": "BOTAFOGO",
         "norm_team": "botafogo",
-        "prob": 12.9
+        "prob": 13.0
+      },
+      {
+        "rank": 9,
+        "team": "GRÊMIO",
+        "norm_team": "gremio",
+        "prob": 12.1
       },
       {
         "rank": 10,
-        "team": "GRÊMIO",
-        "norm_team": "gremio",
-        "prob": 3.3
+        "team": "CORINTHIANS",
+        "norm_team": "corinthians",
+        "prob": 11.1
       },
       {
         "rank": 11,
-        "team": "CORINTHIANS",
-        "norm_team": "corinthians",
-        "prob": 2.9
+        "team": "MIRASSOL",
+        "norm_team": "mirassol",
+        "prob": 7.1
       },
       {
         "rank": 12,
-        "team": "MIRASSOL",
-        "norm_team": "mirassol",
-        "prob": 1.9
-      },
-      {
-        "rank": 13,
         "team": "ATHLETICO-PR",
         "norm_team": "athletico-pr",
+        "prob": 0.0
+      },
+      {
+        "rank": 12,
+        "team": "BAHIA",
+        "norm_team": "bahia",
         "prob": 0.0
       },
       {
@@ -687,14 +687,14 @@
         "team": "BOTAFOGO",
         "norm_team": "botafogo",
         "points": 28,
-        "played": 18,
+        "played": 19,
         "wins": 7,
         "draws": 7,
-        "losses": 4,
-        "goals_for": 28,
-        "goals_against": 23,
-        "goal_diff": 5,
-        "efficiency": 51.85
+        "losses": 5,
+        "goals_for": 29,
+        "goals_against": 25,
+        "goal_diff": 4,
+        "efficiency": 49.12
       },
       {
         "position": 14,
@@ -840,6 +840,20 @@
       },
       {
         "position": 4,
+        "team": "BAHIA",
+        "norm_team": "bahia",
+        "points": 27,
+        "played": 19,
+        "wins": 7,
+        "draws": 6,
+        "losses": 6,
+        "goals_for": 26,
+        "goals_against": 27,
+        "goal_diff": -1,
+        "efficiency": 47.37
+      },
+      {
+        "position": 5,
         "team": "SANTOS",
         "norm_team": "santos",
         "points": 25,
@@ -851,20 +865,6 @@
         "goals_against": 28,
         "goal_diff": 0,
         "efficiency": 46.3
-      },
-      {
-        "position": 5,
-        "team": "BAHIA",
-        "norm_team": "bahia",
-        "points": 24,
-        "played": 18,
-        "wins": 6,
-        "draws": 6,
-        "losses": 6,
-        "goals_for": 24,
-        "goals_against": 26,
-        "goal_diff": -2,
-        "efficiency": 44.44
       },
       {
         "position": 6,
@@ -1248,6 +1248,20 @@
       },
       {
         "position": 13,
+        "team": "BAHIA",
+        "norm_team": "bahia",
+        "points": 11,
+        "played": 10,
+        "wins": 3,
+        "draws": 2,
+        "losses": 5,
+        "goals_for": 10,
+        "goals_against": 14,
+        "goal_diff": -4,
+        "efficiency": 36.67
+      },
+      {
+        "position": 14,
         "team": "INTERNACIONAL",
         "norm_team": "internacional",
         "points": 10,
@@ -1261,7 +1275,7 @@
         "efficiency": 37.04
       },
       {
-        "position": 14,
+        "position": 15,
         "team": "ATLÉTICO-MG",
         "norm_team": "atletico-mg",
         "points": 10,
@@ -1275,7 +1289,7 @@
         "efficiency": 37.04
       },
       {
-        "position": 15,
+        "position": 16,
         "team": "CORINTHIANS",
         "norm_team": "corinthians",
         "points": 9,
@@ -1289,7 +1303,7 @@
         "efficiency": 33.33
       },
       {
-        "position": 16,
+        "position": 17,
         "team": "REMO",
         "norm_team": "remo",
         "points": 9,
@@ -1303,32 +1317,18 @@
         "efficiency": 30.0
       },
       {
-        "position": 17,
-        "team": "BAHIA",
-        "norm_team": "bahia",
-        "points": 8,
-        "played": 9,
-        "wins": 2,
-        "draws": 2,
-        "losses": 5,
-        "goals_for": 8,
-        "goals_against": 13,
-        "goal_diff": -5,
-        "efficiency": 29.63
-      },
-      {
         "position": 18,
         "team": "BOTAFOGO",
         "norm_team": "botafogo",
         "points": 8,
-        "played": 9,
+        "played": 10,
         "wins": 2,
         "draws": 2,
-        "losses": 5,
-        "goals_for": 6,
-        "goals_against": 15,
-        "goal_diff": -9,
-        "efficiency": 29.63
+        "losses": 6,
+        "goals_for": 7,
+        "goals_against": 17,
+        "goal_diff": -10,
+        "efficiency": 26.67
       },
       {
         "position": 19,
@@ -1742,6 +1742,20 @@
       },
       {
         "position": 8,
+        "team": "BAHIA",
+        "norm_team": "bahia",
+        "points": 27,
+        "played": 18,
+        "wins": 7,
+        "draws": 6,
+        "losses": 5,
+        "goals_for": 24,
+        "goals_against": 23,
+        "goal_diff": 1,
+        "efficiency": 50.0
+      },
+      {
+        "position": 9,
         "team": "ATHLETICO-PR",
         "norm_team": "athletico-pr",
         "points": 24,
@@ -1752,20 +1766,6 @@
         "goals_for": 30,
         "goals_against": 28,
         "goal_diff": 2,
-        "efficiency": 47.06
-      },
-      {
-        "position": 9,
-        "team": "BAHIA",
-        "norm_team": "bahia",
-        "points": 24,
-        "played": 17,
-        "wins": 6,
-        "draws": 6,
-        "losses": 5,
-        "goals_for": 22,
-        "goals_against": 22,
-        "goal_diff": 0,
         "efficiency": 47.06
       },
       {
@@ -1871,14 +1871,14 @@
         "team": "BOTAFOGO",
         "norm_team": "botafogo",
         "points": 17,
-        "played": 17,
+        "played": 18,
         "wins": 4,
         "draws": 5,
-        "losses": 8,
-        "goals_for": 14,
-        "goals_against": 26,
-        "goal_diff": -12,
-        "efficiency": 33.33
+        "losses": 9,
+        "goals_for": 15,
+        "goals_against": 28,
+        "goal_diff": -13,
+        "efficiency": 31.48
       },
       {
         "position": 18,
