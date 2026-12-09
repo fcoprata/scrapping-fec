@@ -1,7 +1,7 @@
 {
   "season_year": "2026",
   "competition": "serie-b",
-  "scraped_at": "2026-12-08T17:44:31.749925",
+  "scraped_at": "2026-12-09T20:02:31.851067",
   "teams_summary": [
     {
       "team": "PONTE PRETA",
@@ -685,6 +685,10 @@
       {
         "points": 72,
         "prob": 0.0
+      },
+      {
+        "points": 73,
+        "prob": 100.0
       }
     ]
   },
